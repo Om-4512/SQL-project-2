@@ -1,3 +1,76 @@
+::: {align="center"}
+# 📊 DataTransformer SQL Project
+
+### Transforming Raw Data into Meaningful Insights with MySQL
+
+```{=html}
+<p>
+```
+`<img src="https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">`{=html}
+`<img src="https://img.shields.io/badge/Project-SQL%20Analysis-6C63FF?style=for-the-badge" alt="SQL Analysis">`{=html}
+`<img src="https://img.shields.io/badge/Queries-17-20C997?style=for-the-badge" alt="17 Queries">`{=html}
+`<img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Completed">`{=html}
+```{=html}
+</p>
+```
+**A practical MySQL project demonstrating joins, subqueries, date and
+string functions, window functions, and conditional logic.**
+:::
+
+------------------------------------------------------------------------
+
+## 📌 Table of Contents
+
+-   [🌟 About the Project](#-about-the-project)
+-   [🎯 Project Objectives](#-project-objectives)
+-   [🛠️ Technologies Used](#️-technologies-used)
+-   [🗄️ Database Structure](#️-database-structure)
+-   [📚 SQL Concepts Covered](#-sql-concepts-covered)
+-   [🔍 Query Showcase](#-query-showcase)
+-   [📸 Output Screenshots](#-output-screenshots)
+-   [🚀 How to Run the Project](#-how-to-run-the-project)
+-   [📁 Project Files](#-project-files)
+-   [👨‍💻 Author](#-author)
+
+------------------------------------------------------------------------
+
+## 🌟 About the Project
+
+**DataTransformer** is a hands-on SQL project developed using **MySQL**.
+It creates a database named `DataTransformer` and works with three
+related tables: `Customers`, `Orders`, and `Employees`.
+
+The project demonstrates how SQL can be used to retrieve, combine,
+transform, format, rank, and analyze relational data through practical
+queries.
+
+> 💡 **Project idea:** Learn SQL by solving realistic data retrieval and
+> transformation tasks and checking their outputs.
+
+## 🎯 Project Objectives
+
+-   Understand relationships between tables.
+-   Retrieve related information using different types of joins.
+-   Use subqueries to compare values with averages.
+-   Extract and format date information.
+-   Clean and transform text using string functions.
+-   Calculate running totals and rankings with window functions.
+-   Apply business rules using `CASE WHEN`.
+
+## 🛠️ Technologies Used
+
+  Tool / Technology    Purpose
+  -------------------- ---------------------------------------
+  🐬 MySQL             Database management and SQL execution
+  🖥️ MySQL Workbench   Writing and running SQL queries
+  📄 SQL               Data retrieval and transformation
+  📸 PNG Screenshots   Query output documentation
+
+------------------------------------------------------------------------
+
+
+
+
 # 📊 DataTransformer SQL Project
 
 This project is built on **MySQL**, where a database named `DataTransformer` is created to perform data transformation and analysis across the **Customers**, **Orders**, and **Employees** tables using various SQL queries (Joins, Subqueries, Date Functions, String Functions, Window Functions, and `CASE` Statements). 🗄️✨
