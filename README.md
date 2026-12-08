@@ -469,6 +469,26 @@ FROM Employees;
 
 ---
 
+
+## 👨‍💻 Author
+
+::: {align="center"}
+### ✨ Created & Developed by **Om Jani** ✨
+
+**DataTransformer SQL Project**
+
+*Designed, developed, and documented with curiosity, consistency, and a
+passion for learning SQL.*
+
+------------------------------------------------------------------------
+
+⭐ If you found this project useful, consider giving the repository a
+**Star**!
+
+**Thank you for visiting!** 🙌
+:::
+
+
 ## 🚀 How to Run This Project
 
 1. Open **MySQL Workbench** or any MySQL client. 🖥️
