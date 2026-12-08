@@ -54,7 +54,6 @@ queries.
 
 ------------------------------------------------------------------------
 
-
 ## 🏗️ Database & Table Structure
 
 Database Name: **`DataTransformer`**
