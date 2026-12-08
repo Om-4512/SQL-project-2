@@ -1,18 +1,6 @@
-::: {align="center"}
+
 # 📊 DataTransformer SQL Project
 
-### Transforming Raw Data into Meaningful Insights with MySQL
-
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">`{=html}
-`<img src="https://img.shields.io/badge/Project-SQL%20Analysis-6C63FF?style=for-the-badge" alt="SQL Analysis">`{=html}
-`<img src="https://img.shields.io/badge/Queries-17-20C997?style=for-the-badge" alt="17 Queries">`{=html}
-`<img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Completed">`{=html}
-```{=html}
-</p>
-```
 **A practical MySQL project demonstrating joins, subqueries, date and
 string functions, window functions, and conditional logic.**
 :::
