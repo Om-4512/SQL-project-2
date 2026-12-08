@@ -472,7 +472,7 @@ FROM Employees;
 
 ## 👨‍💻 Author
 
-::: {align="center"}
+
 ### ✨ Created & Developed by **Om Jani** ✨
 
 **DataTransformer SQL Project**
