@@ -2,9 +2,6 @@
 
 This project is built on **MySQL**, where a database named `DataTransformer` is created to perform data transformation and analysis across the **Customers**, **Orders**, and **Employees** tables using various SQL queries (Joins, Subqueries, Date Functions, String Functions, Window Functions, and `CASE` Statements). 🗄️✨
 
----**A practical MySQL project demonstrating joins, subqueries, date and
-string functions, window functions, and conditional logic.**
-:::
 
 ------------------------------------------------------------------------
 
