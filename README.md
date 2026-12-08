@@ -43,16 +43,6 @@ queries.
 -   Calculate running totals and rankings with window functions.
 -   Apply business rules using `CASE WHEN`.
 
-## 🛠️ Technologies Used
-
-  Tool / Technology    Purpose
-  -------------------- ---------------------------------------
-  🐬 MySQL             Database management and SQL execution
-  🖥️ MySQL Workbench   Writing and running SQL queries
-  📄 SQL               Data retrieval and transformation
-  📸 PNG Screenshots   Query output documentation
-
-------------------------------------------------------------------------
 
 ## 🏗️ Database & Table Structure
 
